@@ -34,9 +34,9 @@
 |---|---|
 | Programming | █████████░ 90% |
 | IT Management | ████████░░ 80% |
-| Teaching | ████████░░ 80% |
+| Teaching | ███████░░░ 70% |
 | AI Curiosity | ██████████ 100% |
-| Playing Music | ██████░░░░ 60% |
+| Playing Music Instruments | ██████░░░░ 60% |
 | Fixing Printers | █████░░░░░ 50% |
 | Resisting New Technology | ░░░░░░░░░░ 0% |
 
